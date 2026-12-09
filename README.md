@@ -10,7 +10,7 @@ My master's degree is helping me in exploring the intersection of media theory, 
 * **[Between Stillness and Chaos: Nam June Paik as the Architect of the Modern Digital Experience](./BETWEEN STILLNESS AND CHAOS_ NAM JUNE PAIK AS THE ARCHITECT OF THE MODERN DIGITAL EXPERIENCE.pdf)** *(2026)*  
   An analysis of Nam June Paik's pioneering role in video art and media theory, examining *Global Groove* and *TV Buddha* as early precursors to internet interconnectedness and social media feedback loops.
 
-| **June 15, 1950: Istrian–Dalmatian Exodus** | Digital public history project retracing a family's displacement journey through archival records, oral history, and an interactive StoryMap. | Wix, StoryMapJS, Oral History, Archival Research | [Project Details](./project-June-15.md) · [Live Website](https://ceraalice03.wixsite.com/my-site-3) |  
+* **June 15, 1950: Istrian–Dalmatian Exodus**  Digital public history project retracing a family's displacement journey through archival records, oral history, and an interactive StoryMap. | Wix, StoryMapJS, Oral History, Archival Research | [Project Details](./project-June-15.md) · [Live Website](https://ceraalice03.wixsite.com/my-site-3)   
 
 ---
 
