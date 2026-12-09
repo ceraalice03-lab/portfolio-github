@@ -27,7 +27,7 @@ My master's degree is helping me explore the intersection of media theory, cultu
 
 ## Skills & Tools
 
-- **Art History & New Media Studies:** Contemporary art criticism, history of video art and electronic media, visual culture analysis, and curatorial research.
+- **Art History & New Media Studies:** Contemporary art criticism, history of video art and electronic media, Augmented Reality (AR),visual culture analysis, and curatorial research.
 - **Digital Humanities & Text Encoding:** Text encoding (XML/TEI), digital archiving, semantic web basics and digital curation.
 - **Public Humanities & Cultural Heritage:** Metadata standards, virtual exhibitions, and digital storytelling.
 - **Web Development & Data Visualization:** CMS platforms (WordPress, Omeka, Wix), interactive mapping (StoryMapJS), and network analysis.
