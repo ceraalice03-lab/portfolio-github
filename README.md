@@ -26,6 +26,10 @@ My master's degree is helping me explore the intersection of media theory, cultu
 - **The Stamp Gallery: Digitizing a Family Philatelic Collection** *(2026)*  
   Digital heritage and metadata curation project built on **Omeka** for the *Textual Heritage* course (VeDPH), transforming a personal inherited stamp collection into an open-access digital archive complete with Dublin Core metadata, curated sub-collections, and an interactive geographical provenance map.  
   *Tools:* Omeka, Metadata Standards (Dublin Core), Digital Archiving, Interactive Mapping — [Project Details](./stamp-gallery-project.md) · [Live Project](https://www.vedphlab.it/textualheritage/Aliceee/)
+
+- **Church of San Sebastiano: Interactive & Inclusive AR Guide** *(2026)*  
+  Accessible digital heritage and Augmented Reality (AR) web guide dedicated to the Church of San Sebastiano in Venice ("Temple of Veronese"), featuring a 10-stop mobile tour designed with universal accessibility tools—including audio descriptions, full text transcripts, and an art-historical glossary.  
+  *Tools:* WordPress, Augmented Reality (AR), Inclusive Design, Cultural Heritage Curation — [Project Details](./san-sebastiano-project.md) · [Live Project](https://theawesomewebsite.altervista.org/stop-1/)  
 ---
 
 ## Skills & Tools
