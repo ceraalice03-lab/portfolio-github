@@ -23,6 +23,9 @@ My master's degree is helping me explore the intersection of media theory, cultu
   Digital public history project retracing a family's displacement journey through archival records, oral history, and an interactive StoryMap.  
   *Tools:* Wix, StoryMapJS, Oral History, Archival Research — [Project Details](./project-June-15.md) · [Live Website](https://ceraalice03.wixsite.com/my-site-3)
 
+- **The Stamp Gallery: Digitizing a Family Philatelic Collection** *(2026)*  
+  Digital heritage and metadata curation project built on **Omeka** for the *Textual Heritage* course (VeDPH), transforming a personal inherited stamp collection into an open-access digital archive complete with Dublin Core metadata, curated sub-collections, and an interactive geographical provenance map.  
+  *Tools:* Omeka, Metadata Standards (Dublin Core), Digital Archiving, Interactive Mapping — [Project Details](./stamp-gallery-project.md) · [Live Project](https://www.vedphlab.it/textualheritage/Aliceee/)
 ---
 
 ## Skills & Tools
