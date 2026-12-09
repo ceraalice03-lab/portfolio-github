@@ -7,6 +7,10 @@ My master's degree is helping me explore the intersection of media theory, cultu
 
 ## Research, Academic Essays & Digital Projects
 
+- **Augmenting the Absence: Kinfolk and the Aesthetics of Antagonism in the Contemporary City** *(2026)*  
+  An investigation into Augmented Reality (AR) public art and living digital archives through the work of the collective Movers and Shakers NYC, analyzing how the Kinfolk App reclaims contested urban spaces and institutional museum settings (including Columbus Circle and MoMA) via Claire Bishop's theory of antagonism.  
+  [Essay PDF](./public-art-essay.pdf)
+
 - **Modern Museology: Comparing Physical, Virtual, and Educational Digital Strategies** *(2026)*  
   A comparative analysis of how contemporary museums navigate the "phygital" landscape and redefine the artwork's aura across three distinct models: the Guggenheim Museum New York (physical-first archive), the Girl Museum (born-digital participatory platform), and the Birmingham Museum of Art (hybrid e-learning framework).  
   [Essay PDF](./modern-museology-essay.pdf)
